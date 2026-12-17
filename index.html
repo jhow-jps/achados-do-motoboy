@@ -138,6 +138,9 @@ border-radius:14px;padding:15px 24px;font-size:16px;min-height:56px;box-shadow:5
 .how b{color:var(--neon)}
 footer{color:var(--mut);font-size:13.5px;margin-top:40px;border-top:2px solid var(--linha);padding-top:18px}
 footer b{color:var(--neon)}
+.hero-canais{max-width:620px;margin-top:16px}
+.hero-canais a{flex:1 1 0;padding:14px 10px;font-size:14.5px;min-height:54px;gap:8px}
+.hero-canais svg{width:20px;height:20px;flex:none}
 .bottom-nav{display:none}
 :focus-visible{outline:3px solid var(--neon);outline-offset:2px}
 section[id],h2[id]{scroll-margin-top:16px}
@@ -151,17 +154,20 @@ section[id],h2[id]{scroll-margin-top:16px}
  .fala{padding:17px}.fala img{width:88px;height:88px}
  .wa{display:flex;width:100%}
  .how{padding:18px}
- .bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:8px;
+ .bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:.95fr .95fr 1fr 1.15fr;gap:8px;
  background:rgba(11,11,13,.96);border-top:3px solid var(--neon);
  padding:10px 12px max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
  .bottom-nav a{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:13px;
  background:var(--asfalto2);border:2px solid var(--linha);color:var(--papel);text-decoration:none;
  font-weight:900;font-size:14px;text-transform:uppercase;letter-spacing:.4px}
- .bottom-nav a:last-child{background:#22c55e;border-color:#0b0b0d;color:#04150a}
+ .bottom-nav a{padding:0 4px;text-align:center}
+ .bottom-nav a.wa-nav{background:#22c55e;border-color:#0b0b0d;color:#04150a}
+ .bottom-nav a.tg-nav{background:#168acd;border-color:#0b0b0d;color:#fff}
 }
 @media(max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:14px}.cb{padding:11px}.dica{font-size:12.5px}
 .card h3{font-size:14px}.pr strong{font-size:20px;white-space:nowrap}.parc{font-size:11px}
 .btn{font-size:12px;padding:11px 4px}.loja{font-size:10px}.badge{font-size:10px;padding:4px 8px}}
+@media(max-width:400px){.bottom-nav a{font-size:12px}}
 @media(max-width:360px){.grid{grid-template-columns:1fr}.card img{aspect-ratio:4/3}}
 </style>
 </head>
@@ -171,6 +177,10 @@ section[id],h2[id]{scroll-margin-top:16px}
 <h1>Achados do<br><em>Motoboy</em></h1>
 <p>Kit de sobrevivência de quem vive na rua: <b>capa, bota, suporte, carregador, baú e manutenção</b> — selecionado por motoboy, pra motoboy, na Shopee e no Mercado Livre. Você compra direto na loja, eu só indico o que aguenta o plantão.</p>
 <span class="publi">#publi · links de afiliado — comissão sem custo extra pra você</span>
+<div class="canais hero-canais">
+<a class="wa" href="https://chat.whatsapp.com/DFWx1pg47LrJGfsL5wn482" target="_blank" rel="noopener">Grupo WhatsApp</a>
+<a class="tg" href="https://t.me/achadosdomotoboy" target="_blank" rel="noopener" aria-label="Entrar no canal do Telegram Achados do Motoboy"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6 19 19.3c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.6L18.5 7c.4-.3-.1-.5-.6-.2L7.6 13.3 3.2 11.9c-1-.3-1-1 .2-1.4l17.3-6.7c.8-.3 1.5.2 1.2.8Z"/></svg>Canal Telegram</a>
+</div>
 <div class="stats">
 <div class="stat"><b data-stat="produtos">–</b>achados pra motoboy</div>
 <div class="stat"><b data-stat="baratos">–</b>itens até R$ 30</div>
@@ -597,9 +607,9 @@ section[id],h2[id]{scroll-margin-top:16px}
 <li>Entra no <b>grupo de promoções</b> pra pegar os achados e cupons conferidos assim que saírem.</li>
 </ol></div>
 
-<footer><b>ACHADOS DO MOTOBOY</b> — feito por motoboy, pra motoboy · Zona Leste, São Paulo/SP · WhatsApp (11) 96830-9324 · Grupo de promoções: (11) 95850-4951 · Máximo respeito a quem tá no corre.</footer>
+<footer><b>ACHADOS DO MOTOBOY</b> — feito por motoboy, pra motoboy · Zona Leste, São Paulo/SP · WhatsApp (11) 96830-9324 · Grupo de promoções: (11) 95850-4951 · Telegram: <a href="https://t.me/achadosdomotoboy" target="_blank" rel="noopener" style="color:#5ec8f2;font-weight:800">t.me/achadosdomotoboy</a> · Máximo respeito a quem tá no corre.</footer>
 </main>
-<nav class="bottom-nav" aria-label="Atalhos"><a href="#destaques">Destaques</a><a href="#produtos">Produtos</a><a href="https://chat.whatsapp.com/DFWx1pg47LrJGfsL5wn482" target="_blank" rel="noopener">GRUPO</a></nav>
+<nav class="bottom-nav" aria-label="Atalhos"><a href="#destaques">Destaques</a><a href="#produtos">Produtos</a><a class="wa-nav" href="https://chat.whatsapp.com/DFWx1pg47LrJGfsL5wn482" target="_blank" rel="noopener">WhatsApp</a><a class="tg-nav" href="https://t.me/achadosdomotoboy" target="_blank" rel="noopener">Telegram</a></nav>
 <script>
 var grid=document.getElementById("grid");
 var cards=Array.prototype.slice.call(grid.querySelectorAll(".card"));

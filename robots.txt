@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://jhow-jps.github.io/achados-do-motoboy/sitemap.xml
